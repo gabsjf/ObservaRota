@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<!DOCTYPE dspace-dc-types SYSTEM "dspace-dc-types.dtd">
+
+<dspace-dc-types>
+
+  <dspace-header>
+    <title>Esquema de metadados "rbo" (Rota Bio Oceânica) — ObservaRota</title>
+    <author>Projeto PIBIC ObservaRota</author>
+  </dspace-header>
+
+  <dc-schema>
+    <name>rbo</name>
+    <namespace>http://observarota.org/metadata/rbo/</namespace>
+  </dc-schema>
+
+  <dc-type>
+    <schema>rbo</schema>
+    <element>tipoConteudo</element>
+    <scope_note>Vocabulário controlado: artigo, video, reportagem, noticia, documento. Usado para facetas de busca.</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>rbo</schema>
+    <element>tema</element>
+    <scope_note>Tema/assunto do conteúdo relacionado à Rota Bio Oceânica (ex: biodiversidade marinha, pesca, turismo, legislação ambiental, povos tradicionais). Campo repetível.</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>rbo</schema>
+    <element>palavraChave</element>
+    <scope_note>Palavras-chave livres que enriquecem a busca lexical e os embeddings. Campo repetível.</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>rbo</schema>
+    <element>regiao</element>
+    <scope_note>Região/trecho da Rota Bio Oceânica ao qual o conteúdo se refere (texto livre; pode também ser representado via relacionamento com um item do tipo Local).</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>rbo</schema>
+    <element>resumoEstendido</element>
+    <scope_note>Resumo mais rico e contextual do que dc.description.abstract, pensado como base textual para embeddings/RAG futuro.</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>rbo</schema>
+    <element>formato</element>
+    <scope_note>Vocabulário controlado: pdf, video, audio, imagem, texto-web. Orienta o pipeline de ingestão (OCR, transcrição, etc.) numa fase futura.</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>rbo</schema>
+    <element>fonte</element>
+    <scope_note>Veículo, canal ou instituição de origem do conteúdo (proveniência).</scope_note>
+  </dc-type>
+
+  <dc-type>
+    <schema>rbo</schema>
+    <element>dataFato</element>
+    <scope_note>Data do fato/evento relatado, distinta de dc.date.issued (data de publicação).</scope_note>
+  </dc-type>
+
+</dspace-dc-types>

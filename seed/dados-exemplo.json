@@ -1,0 +1,513 @@
+{
+  "_comentario": "Dados FICTICIOS para nao deixar o DSpace vazio durante testes. Pessoas, veiculos e conteudos sao inventados; os locais sao reais. Carregue com: python seed/carregar.py",
+  "comunidade": {
+    "nome": "ObservaRota — dados de exemplo",
+    "descricao": "Comunidade com dados fictícios para testar o DSpace do ObservaRota. Pode ser apagada e recriada com 'python seed/carregar.py --reset'."
+  },
+  "colecoes": [
+    { "chave": "artigos", "nome": "Artigos", "entityType": "Artigo" },
+    { "chave": "videos", "nome": "Vídeos", "entityType": "Video" },
+    { "chave": "reportagens", "nome": "Reportagens", "entityType": "Reportagem" },
+    { "chave": "noticias", "nome": "Notícias", "entityType": "Noticia" },
+    { "chave": "documentos", "nome": "Documentos", "entityType": "Documento" },
+    { "chave": "pessoas", "nome": "Pessoas", "entityType": "Pessoa" },
+    { "chave": "locais", "nome": "Locais", "entityType": "Local" }
+  ],
+  "itens": [
+    {
+      "chave": "pessoa-duarte", "colecao": "pessoas",
+      "metadados": {
+        "dc.title": "Duarte, Helena",
+        "dc.description": "Pessoa fictícia. Pesquisadora de logística e integração regional, estuda os corredores de exportação do Centro-Oeste brasileiro."
+      }
+    },
+    {
+      "chave": "pessoa-benitez", "colecao": "pessoas",
+      "metadados": {
+        "dc.title": "Benítez, Ricardo",
+        "dc.description": "Pessoa fictícia. Jornalista paraguaio que cobre o Chaco e a fronteira com o Brasil."
+      }
+    },
+    {
+      "chave": "pessoa-okada", "colecao": "pessoas",
+      "metadados": {
+        "dc.title": "Okada, Marina",
+        "dc.description": "Pessoa fictícia. Bióloga dedicada à ecologia de estradas no Pantanal e no Chaco."
+      }
+    },
+    {
+      "chave": "pessoa-albuquerque", "colecao": "pessoas",
+      "metadados": {
+        "dc.title": "Albuquerque, Joaquim",
+        "dc.description": "Pessoa fictícia. Antropólogo que trabalha com comunidades indígenas e tradicionais ao longo do corredor."
+      }
+    },
+    {
+      "chave": "pessoa-rojas", "colecao": "pessoas",
+      "metadados": {
+        "dc.title": "Rojas, Valentina",
+        "dc.description": "Pessoa fictícia. Economista chilena especializada em comércio exterior e nos portos do norte do Chile."
+      }
+    },
+    {
+      "chave": "pessoa-ferraz", "colecao": "pessoas",
+      "metadados": {
+        "dc.title": "Ferraz, Tiago",
+        "dc.description": "Pessoa fictícia. Documentarista do Coletivo Audiovisual Fronteira."
+      }
+    },
+    {
+      "chave": "pessoa-mendez", "colecao": "pessoas",
+      "metadados": {
+        "dc.title": "Méndez, Lucía",
+        "dc.description": "Pessoa fictícia. Repórter de Salta que cobre economia e infraestrutura no noroeste argentino."
+      }
+    },
+    {
+      "chave": "pessoa-nogueira", "colecao": "pessoas",
+      "metadados": {
+        "dc.title": "Nogueira, Camila",
+        "dc.description": "Pessoa fictícia. Repórter de Mato Grosso do Sul especializada em meio ambiente e desenvolvimento regional."
+      }
+    },
+
+    {
+      "chave": "local-campo-grande", "colecao": "locais",
+      "metadados": {
+        "dc.title": "Campo Grande (MS, Brasil)",
+        "rbo.regiao": "Trecho brasileiro (MS)",
+        "dc.description": "Capital de Mato Grosso do Sul e principal centro urbano do trecho brasileiro do corredor rodoviário bioceânico."
+      }
+    },
+    {
+      "chave": "local-porto-murtinho", "colecao": "locais",
+      "metadados": {
+        "dc.title": "Porto Murtinho (MS, Brasil)",
+        "rbo.regiao": "Fronteira Brasil–Paraguai",
+        "dc.description": "Município sul-mato-grossense às margens do Rio Paraguai, na fronteira com o Paraguai. Ponto de travessia do corredor para Carmelo Peralta."
+      }
+    },
+    {
+      "chave": "local-carmelo-peralta", "colecao": "locais",
+      "metadados": {
+        "dc.title": "Carmelo Peralta (Alto Paraguay, Paraguai)",
+        "rbo.regiao": "Fronteira Brasil–Paraguai",
+        "dc.description": "Município paraguaio em frente a Porto Murtinho, do outro lado do Rio Paraguai. Porta de entrada do corredor no Chaco paraguaio."
+      }
+    },
+    {
+      "chave": "local-chaco", "colecao": "locais",
+      "metadados": {
+        "dc.title": "Chaco Paraguaio",
+        "rbo.regiao": "Trecho paraguaio (Chaco)",
+        "dc.description": "Região semiárida do oeste do Paraguai atravessada pelo corredor entre Carmelo Peralta e a fronteira argentina, passando pela área de Loma Plata e Mariscal Estigarribia."
+      }
+    },
+    {
+      "chave": "local-pozo-hondo", "colecao": "locais",
+      "metadados": {
+        "dc.title": "Pozo Hondo – Misión La Paz",
+        "rbo.regiao": "Fronteira Paraguai–Argentina",
+        "dc.description": "Ponto de fronteira entre o Paraguai (Pozo Hondo) e a Argentina (Misión La Paz, província de Salta), às margens do Rio Pilcomayo."
+      }
+    },
+    {
+      "chave": "local-salta-jujuy", "colecao": "locais",
+      "metadados": {
+        "dc.title": "Salta e Jujuy (Argentina)",
+        "rbo.regiao": "Trecho argentino (Salta e Jujuy)",
+        "dc.description": "Províncias do noroeste argentino atravessadas pelo corredor antes da subida da Cordilheira dos Andes."
+      }
+    },
+    {
+      "chave": "local-paso-jama", "colecao": "locais",
+      "metadados": {
+        "dc.title": "Paso de Jama (Argentina–Chile)",
+        "rbo.regiao": "Fronteira Argentina–Chile",
+        "dc.description": "Passo de fronteira entre a Argentina (Jujuy) e o Chile na Cordilheira dos Andes, a mais de 4.000 m de altitude."
+      }
+    },
+    {
+      "chave": "local-antofagasta", "colecao": "locais",
+      "metadados": {
+        "dc.title": "Antofagasta e Mejillones (Chile)",
+        "rbo.regiao": "Trecho chileno (Antofagasta)",
+        "dc.description": "Região portuária do norte do Chile, com os portos de Antofagasta e Mejillones, saída do corredor para o Oceano Pacífico."
+      }
+    },
+
+    {
+      "chave": "artigo-custos", "colecao": "artigos",
+      "autores": ["pessoa-duarte", "pessoa-rojas"],
+      "locais": ["local-campo-grande", "local-antofagasta"],
+      "metadados": {
+        "dc.title": "Custos logísticos na exportação de grãos do Centro-Oeste pelo corredor bioceânico: uma estimativa comparativa",
+        "dc.date.issued": "2024-06-15",
+        "rbo.dataFato": "2024",
+        "rbo.tipoConteudo": "artigo",
+        "rbo.formato": "pdf",
+        "rbo.tema": ["Infraestrutura e logística", "Comércio exterior"],
+        "rbo.palavraChave": ["exportação de grãos", "frete rodoviário", "portos do Pacífico", "mercado asiático", "custo logístico"],
+        "rbo.regiao": "Corredor completo",
+        "rbo.fonte": "Revista Sul-Americana de Logística e Integração",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Compara o custo estimado de exportar soja e milho de Mato Grosso do Sul para a Ásia pelos portos do norte do Chile com a rota tradicional pelos portos de Santos e Paranaguá.",
+        "rbo.resumoEstendido": "O artigo constrói cenários de custo porta a porta para cargas de grãos com origem em Campo Grande, considerando frete rodoviário, travessias de fronteira, tarifas portuárias e frete marítimo até portos asiáticos. Os resultados sugerem redução do tempo de trânsito marítimo pela saída no Pacífico, mas ressaltam que o ganho depende da eficiência aduaneira nas três fronteiras e da disponibilidade de carga de retorno. Os autores discutem ainda a sensibilidade dos resultados ao preço do diesel e à sazonalidade da safra."
+      }
+    },
+    {
+      "chave": "artigo-fauna", "colecao": "artigos",
+      "autores": ["pessoa-okada"],
+      "locais": ["local-porto-murtinho", "local-chaco"],
+      "metadados": {
+        "dc.title": "Atropelamento de fauna silvestre em rodovias do Pantanal e do Chaco: proposta de protocolo de monitoramento",
+        "dc.date.issued": "2025-03-10",
+        "rbo.dataFato": "2024-10",
+        "rbo.tipoConteudo": "artigo",
+        "rbo.formato": "pdf",
+        "rbo.tema": ["Meio ambiente e biodiversidade"],
+        "rbo.palavraChave": ["fauna atropelada", "passagens de fauna", "monitoramento", "Pantanal", "Chaco"],
+        "rbo.regiao": "Fronteira Brasil–Paraguai",
+        "rbo.fonte": "Cadernos de Ecologia de Estradas",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Propõe um protocolo padronizado para registrar atropelamentos de fauna ao longo do corredor, comparável entre Brasil e Paraguai.",
+        "rbo.resumoEstendido": "A partir de uma revisão de métodos usados em ecologia de estradas, o trabalho define frequência de amostragem, trechos prioritários e um formato comum de registro para os dois lados da fronteira. São destacadas espécies de interesse, como tamanduá-bandeira, onça-parda e cervo-do-pantanal, e discutidos pontos candidatos a passagens de fauna. O protocolo foi pensado para ser aplicado por equipes locais e alimentar uma base de dados compartilhada."
+      }
+    },
+    {
+      "chave": "artigo-consulta", "colecao": "artigos",
+      "autores": ["pessoa-albuquerque", "pessoa-benitez"],
+      "locais": ["local-chaco", "local-carmelo-peralta"],
+      "metadados": {
+        "dc.title": "Comunidades indígenas do Chaco e as grandes obras viárias: participação e consulta prévia",
+        "dc.date.issued": "2024-11-20",
+        "rbo.dataFato": "2024",
+        "rbo.tipoConteudo": "artigo",
+        "rbo.formato": "pdf",
+        "rbo.tema": ["Povos indígenas e comunidades tradicionais", "Integração regional e acordos"],
+        "rbo.palavraChave": ["consulta prévia", "Convenção 169 da OIT", "território", "Chaco"],
+        "rbo.regiao": "Trecho paraguaio (Chaco)",
+        "rbo.fonte": "Revista de Antropologia e Território",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Analisa como mecanismos de consulta prévia, livre e informada podem ser aplicados a obras de infraestrutura no Chaco paraguaio.",
+        "rbo.resumoEstendido": "O artigo discute o marco da consulta prévia, livre e informada e sua aplicação a projetos rodoviários de grande escala que atravessam territórios indígenas. Com base em revisão de literatura e relatos de campo, os autores identificam desafios como a distância entre comunidades, barreiras linguísticas e o calendário das obras. Ao final, propõem diretrizes para que a participação das comunidades ocorra antes das decisões de traçado e de compensação."
+      }
+    },
+    {
+      "chave": "artigo-turismo", "colecao": "artigos",
+      "autores": ["pessoa-rojas", "pessoa-mendez"],
+      "locais": ["local-salta-jujuy", "local-paso-jama", "local-antofagasta"],
+      "metadados": {
+        "dc.title": "Potencial turístico del corredor bioceánico entre el Pantanal y el desierto de Atacama",
+        "dc.date.issued": "2025-09-05",
+        "rbo.dataFato": "2025",
+        "rbo.tipoConteudo": "artigo",
+        "rbo.formato": "pdf",
+        "rbo.tema": ["Turismo", "Desenvolvimento regional"],
+        "rbo.palavraChave": ["turismo de ruta", "desierto de Atacama", "noroeste argentino", "Pantanal", "circuitos integrados"],
+        "rbo.regiao": "Corredor completo",
+        "rbo.fonte": "Revista Latinoamericana de Turismo y Territorio",
+        "dc.language.iso": "es",
+        "dc.description.abstract": "Identifica atractivos y obstáculos para la creación de circuitos turísticos integrados a lo largo del corredor.",
+        "rbo.resumoEstendido": "El trabajo mapea atractivos naturales y culturales en los cuatro países del corredor, desde el Pantanal sul-mato-grossense hasta el desierto de Atacama, y evalúa la infraestructura de servicios disponible en cada tramo. Se señalan como principales obstáculos la escasa oferta de alojamiento en el Chaco y la falta de información turística integrada. Las autoras proponen tres circuitos piloto de distinta duración."
+      }
+    },
+
+    {
+      "chave": "video-travessia", "colecao": "videos",
+      "autores": ["pessoa-ferraz"],
+      "locais": ["local-porto-murtinho", "local-carmelo-peralta"],
+      "metadados": {
+        "dc.title": "A travessia do Rio Paraguai: Porto Murtinho e Carmelo Peralta",
+        "dc.date.issued": "2025-05-12",
+        "rbo.dataFato": "2025-04",
+        "rbo.tipoConteudo": "video",
+        "rbo.formato": "video",
+        "rbo.tema": ["Infraestrutura e logística", "Desenvolvimento regional"],
+        "rbo.palavraChave": ["ponte", "Rio Paraguai", "fronteira", "documentário"],
+        "rbo.regiao": "Fronteira Brasil–Paraguai",
+        "rbo.fonte": "Coletivo Audiovisual Fronteira",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Documentário de curta-metragem sobre o cotidiano das duas cidades que ficam frente a frente no Rio Paraguai.",
+        "rbo.resumoEstendido": "O vídeo acompanha moradores de Porto Murtinho e de Carmelo Peralta que atravessam o rio de balsa e de lancha, e registra as expectativas de comerciantes, pescadores e servidores públicos em relação à ligação rodoviária entre as duas margens. Há depoimentos em português e espanhol, com legendas. Duração aproximada: 18 minutos."
+      }
+    },
+    {
+      "chave": "video-entrevista", "colecao": "videos",
+      "autores": ["pessoa-ferraz", "pessoa-duarte"],
+      "locais": ["local-campo-grande"],
+      "relacionados": ["video-travessia"],
+      "metadados": {
+        "dc.title": "Entrevista: o que muda para o transporte de cargas com o corredor bioceânico",
+        "dc.date.issued": "2024-08-30",
+        "rbo.dataFato": "2024-08",
+        "rbo.tipoConteudo": "video",
+        "rbo.formato": "video",
+        "rbo.tema": ["Infraestrutura e logística", "Comércio exterior"],
+        "rbo.palavraChave": ["entrevista", "transporte de cargas", "exportação", "logística"],
+        "rbo.regiao": "Corredor completo",
+        "rbo.fonte": "Coletivo Audiovisual Fronteira",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Entrevista com uma pesquisadora de logística sobre os impactos esperados do corredor no transporte de cargas.",
+        "rbo.resumoEstendido": "Na conversa, a pesquisadora explica as diferenças entre exportar pelos portos do Atlântico e do Pacífico, comenta os gargalos nas fronteiras e responde a perguntas sobre quais setores de Mato Grosso do Sul podem se beneficiar primeiro. Duração aproximada: 25 minutos."
+      }
+    },
+    {
+      "chave": "video-chaco", "colecao": "videos",
+      "autores": ["pessoa-ferraz", "pessoa-benitez"],
+      "locais": ["local-chaco", "local-pozo-hondo"],
+      "relacionados": ["video-travessia"],
+      "metadados": {
+        "dc.title": "Chaco em movimento: a vida às margens da nova rodovia",
+        "dc.date.issued": "2025-10-02",
+        "rbo.dataFato": "2025-09",
+        "rbo.tipoConteudo": "video",
+        "rbo.formato": "video",
+        "rbo.tema": ["Povos indígenas e comunidades tradicionais", "Desenvolvimento regional"],
+        "rbo.palavraChave": ["Chaco", "comunidades", "rodovia", "transformações locais"],
+        "rbo.regiao": "Trecho paraguaio (Chaco)",
+        "rbo.fonte": "Coletivo Audiovisual Fronteira",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Série de registros curtos sobre comunidades e pequenos produtores do Chaco paraguaio ao longo da rodovia.",
+        "rbo.resumoEstendido": "Em quatro episódios curtos, o vídeo mostra como estâncias, comunidades indígenas e pequenos comércios do Chaco percebem a chegada da rodovia pavimentada: acesso a serviços de saúde e educação, aumento do tráfego e mudanças no preço da terra. Depoimentos em espanhol, com legendas em português."
+      }
+    },
+
+    {
+      "chave": "reportagem-fronteira", "colecao": "reportagens",
+      "autores": ["pessoa-benitez"],
+      "locais": ["local-porto-murtinho", "local-carmelo-peralta"],
+      "relacionados": ["artigo-custos"],
+      "metadados": {
+        "dc.title": "Cidades da fronteira se preparam para o aumento do fluxo de caminhões",
+        "dc.date.issued": "2025-02-18",
+        "rbo.dataFato": "2025-02",
+        "rbo.tipoConteudo": "reportagem",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Desenvolvimento regional", "Infraestrutura e logística"],
+        "rbo.palavraChave": ["caminhões", "planejamento urbano", "serviços", "segurança viária"],
+        "rbo.regiao": "Fronteira Brasil–Paraguai",
+        "rbo.fonte": "Jornal Fronteira Oeste",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Reportagem sobre como Porto Murtinho e Carmelo Peralta planejam lidar com o tráfego pesado esperado com o corredor.",
+        "rbo.resumoEstendido": "A reportagem ouve gestores municipais, comerciantes e caminhoneiros sobre a demanda por pátios de estacionamento, postos de combustível, hospedagem e serviços de saúde nas duas cidades. Também aborda a preocupação com a segurança viária no perímetro urbano e a necessidade de vias de contorno. O texto cita estimativas acadêmicas sobre o potencial de redução de custos logísticos do corredor."
+      }
+    },
+    {
+      "chave": "reportagem-pantanal", "colecao": "reportagens",
+      "autores": ["pessoa-nogueira"],
+      "locais": ["local-porto-murtinho", "local-chaco"],
+      "relacionados": ["artigo-fauna"],
+      "metadados": {
+        "dc.title": "Entre o asfalto e o Pantanal: pesquisadores alertam para impactos sobre a fauna",
+        "dc.date.issued": "2025-04-07",
+        "rbo.dataFato": "2025-03",
+        "rbo.tipoConteudo": "reportagem",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Meio ambiente e biodiversidade"],
+        "rbo.palavraChave": ["Pantanal", "fauna", "atropelamentos", "passagens de fauna", "licenciamento ambiental"],
+        "rbo.regiao": "Fronteira Brasil–Paraguai",
+        "rbo.fonte": "Jornal Fronteira Oeste",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Reportagem sobre os riscos do aumento do tráfego para a fauna silvestre no trecho pantaneiro do corredor.",
+        "rbo.resumoEstendido": "Com base em um protocolo de monitoramento proposto por pesquisadores, a reportagem descreve os trechos considerados mais sensíveis entre Porto Murtinho e o Chaco paraguaio e as medidas de mitigação em discussão, como passagens de fauna, cercas-guia e redutores de velocidade. Também ouve produtores rurais e técnicos ambientais sobre o licenciamento das obras."
+      }
+    },
+    {
+      "chave": "reportagem-salta", "colecao": "reportagens",
+      "autores": ["pessoa-mendez"],
+      "locais": ["local-salta-jujuy", "local-paso-jama"],
+      "relacionados": ["artigo-turismo"],
+      "metadados": {
+        "dc.title": "Salta y Jujuy apuestan al corredor bioceánico para diversificar su economía",
+        "dc.date.issued": "2025-07-21",
+        "rbo.dataFato": "2025-07",
+        "rbo.tipoConteudo": "reportagem",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Desenvolvimento regional", "Comércio exterior", "Turismo"],
+        "rbo.palavraChave": ["Salta", "Jujuy", "economías regionales", "exportaciones", "turismo"],
+        "rbo.regiao": "Trecho argentino (Salta e Jujuy)",
+        "rbo.fonte": "Diario del Noroeste",
+        "dc.language.iso": "es",
+        "dc.description.abstract": "Crónica sobre las expectativas de productores y empresarios del noroeste argentino frente al corredor.",
+        "rbo.resumoEstendido": "La nota recorre cooperativas, bodegas y empresas de transporte de Salta y Jujuy que ven en el corredor una salida más directa hacia los puertos del Pacífico y hacia el mercado brasileño. También recoge dudas sobre el estado de las rutas provinciales y sobre los horarios de atención en los pasos fronterizos de alta montaña."
+      }
+    },
+    {
+      "chave": "reportagem-portos", "colecao": "reportagens",
+      "autores": ["pessoa-nogueira", "pessoa-rojas"],
+      "locais": ["local-antofagasta"],
+      "relacionados": ["reportagem-fronteira", "artigo-custos"],
+      "metadados": {
+        "dc.title": "Portos do norte do Chile disputam as cargas do corredor bioceânico",
+        "dc.date.issued": "2025-11-10",
+        "rbo.dataFato": "2025-10",
+        "rbo.tipoConteudo": "reportagem",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Comércio exterior", "Infraestrutura e logística"],
+        "rbo.palavraChave": ["portos", "Antofagasta", "Mejillones", "Pacífico", "Ásia"],
+        "rbo.regiao": "Trecho chileno (Antofagasta)",
+        "rbo.fonte": "Jornal Fronteira Oeste",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Reportagem sobre a preparação dos portos de Antofagasta e Mejillones para receber cargas vindas do Brasil, do Paraguai e da Argentina.",
+        "rbo.resumoEstendido": "A reportagem compara a infraestrutura dos terminais do norte chileno, a oferta de linhas marítimas para a Ásia e as necessidades de armazenagem para cargas do corredor. Especialistas ouvidos avaliam que a competição entre os portos pode reduzir tarifas, mas alertam que o volume inicial de carga brasileira ainda é incerto."
+      }
+    },
+
+    {
+      "chave": "noticia-ponte", "colecao": "noticias",
+      "autores": ["pessoa-nogueira"],
+      "locais": ["local-porto-murtinho", "local-carmelo-peralta"],
+      "metadados": {
+        "dc.title": "Obras da ponte entre Porto Murtinho e Carmelo Peralta entram em nova etapa",
+        "dc.date.issued": "2025-08-14",
+        "rbo.dataFato": "2025-08-13",
+        "rbo.tipoConteudo": "noticia",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Infraestrutura e logística"],
+        "rbo.palavraChave": ["ponte", "Rio Paraguai", "obras", "navegação"],
+        "rbo.regiao": "Fronteira Brasil–Paraguai",
+        "rbo.fonte": "Jornal Fronteira Oeste",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Nota sobre o andamento das obras da ponte sobre o Rio Paraguai.",
+        "rbo.resumoEstendido": "Nota curta sobre o início de uma nova etapa das obras da ponte que ligará Porto Murtinho a Carmelo Peralta, com orientações sobre alterações temporárias na navegação do rio perto do canteiro de obras."
+      }
+    },
+    {
+      "chave": "noticia-seminario", "colecao": "noticias",
+      "autores": ["pessoa-nogueira"],
+      "locais": ["local-campo-grande"],
+      "metadados": {
+        "dc.title": "Seminário em Campo Grande discute integração regional e o corredor bioceânico",
+        "dc.date.issued": "2024-10-03",
+        "rbo.dataFato": "2024-10-01",
+        "rbo.tipoConteudo": "noticia",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Integração regional e acordos", "Desenvolvimento regional"],
+        "rbo.palavraChave": ["seminário", "pesquisa", "integração regional", "rede de pesquisadores"],
+        "rbo.regiao": "Trecho brasileiro (MS)",
+        "rbo.fonte": "Jornal Fronteira Oeste",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Evento reuniu pesquisadores dos quatro países do corredor para discutir agendas de pesquisa comuns.",
+        "rbo.resumoEstendido": "O seminário teve mesas sobre logística, meio ambiente, povos indígenas e turismo, e terminou com a proposta de criar uma rede de pesquisadores para compartilhar dados sobre o corredor. As apresentações devem ser disponibilizadas em um repositório digital."
+      }
+    },
+    {
+      "chave": "noticia-caravana", "colecao": "noticias",
+      "autores": ["pessoa-benitez"],
+      "locais": ["local-campo-grande", "local-chaco", "local-antofagasta"],
+      "metadados": {
+        "dc.title": "Caravana de empresarios recorre el corredor desde Campo Grande hasta el Pacífico",
+        "dc.date.issued": "2025-06-02",
+        "rbo.dataFato": "2025-05",
+        "rbo.tipoConteudo": "noticia",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Comércio exterior", "Integração regional e acordos"],
+        "rbo.palavraChave": ["caravana", "empresarios", "misión comercial", "pasos fronterizos"],
+        "rbo.regiao": "Corredor completo",
+        "rbo.fonte": "Noticias del Chaco",
+        "dc.language.iso": "es",
+        "dc.description.abstract": "Una comitiva de empresarios de los cuatro países recorrió el corredor por tierra para evaluar tiempos de viaje y pasos fronterizos.",
+        "rbo.resumoEstendido": "Durante diez días, la caravana registró tiempos de recorrido, estado de las rutas y demoras en los controles fronterizos entre Brasil, Paraguay, Argentina y Chile. Los participantes destacaron la mejora de los tramos pavimentados en el Chaco y pidieron mayor coordinación entre las aduanas."
+      }
+    },
+    {
+      "chave": "noticia-jama", "colecao": "noticias",
+      "autores": ["pessoa-mendez"],
+      "locais": ["local-paso-jama"],
+      "metadados": {
+        "dc.title": "Cierre temporal del Paso de Jama por nevadas",
+        "dc.date.issued": "2025-07-08",
+        "rbo.dataFato": "2025-07-07",
+        "rbo.tipoConteudo": "noticia",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Infraestrutura e logística"],
+        "rbo.palavraChave": ["Paso de Jama", "nevadas", "cierre", "transporte de cargas"],
+        "rbo.regiao": "Fronteira Argentina–Chile",
+        "rbo.fonte": "Diario del Noroeste",
+        "dc.language.iso": "es",
+        "dc.description.abstract": "El paso fronterizo permaneció cerrado de forma preventiva por acumulación de nieve en la ruta.",
+        "rbo.resumoEstendido": "La nota informa el cierre preventivo del Paso de Jama y las recomendaciones a los transportistas que se encontraban en ruta, y recuerda que los cierres por condiciones climáticas son frecuentes en invierno y afectan la previsibilidad de las cargas del corredor."
+      }
+    },
+    {
+      "chave": "noticia-aduana", "colecao": "noticias",
+      "autores": ["pessoa-benitez"],
+      "locais": ["local-pozo-hondo"],
+      "relacionados": ["noticia-jama", "noticia-caravana"],
+      "metadados": {
+        "dc.title": "Paraguay y Argentina discuten un control aduanero integrado en Pozo Hondo",
+        "dc.date.issued": "2025-09-18",
+        "rbo.dataFato": "2025-09-16",
+        "rbo.tipoConteudo": "noticia",
+        "rbo.formato": "texto-web",
+        "rbo.tema": ["Integração regional e acordos", "Comércio exterior"],
+        "rbo.palavraChave": ["aduana", "control integrado", "Pozo Hondo", "Misión La Paz", "frontera"],
+        "rbo.regiao": "Fronteira Paraguai–Argentina",
+        "rbo.fonte": "Noticias del Chaco",
+        "dc.language.iso": "es",
+        "dc.description.abstract": "Autoridades aduaneras de ambos países se reunieron para avanzar en un esquema de control integrado en el paso fronterizo.",
+        "rbo.resumoEstendido": "Según la nota, la propuesta prevé que los controles migratorios y aduaneros de ambos países se realicen en un único punto, para reducir el tiempo de espera de los camiones. Las partes acordaron un cronograma de reuniones técnicas."
+      }
+    },
+
+    {
+      "chave": "documento-diagnostico", "colecao": "documentos",
+      "autores": ["pessoa-okada", "pessoa-albuquerque"],
+      "locais": ["local-porto-murtinho", "local-carmelo-peralta"],
+      "metadados": {
+        "dc.title": "Diagnóstico socioambiental do trecho Porto Murtinho – Carmelo Peralta",
+        "dc.date.issued": "2024-12-09",
+        "rbo.dataFato": "2024",
+        "rbo.tipoConteudo": "documento",
+        "rbo.formato": "pdf",
+        "rbo.tema": ["Meio ambiente e biodiversidade", "Povos indígenas e comunidades tradicionais"],
+        "rbo.palavraChave": ["diagnóstico socioambiental", "áreas úmidas", "comunidades ribeirinhas", "Rio Paraguai"],
+        "rbo.regiao": "Fronteira Brasil–Paraguai",
+        "rbo.fonte": "Grupo de Trabalho Socioambiental do Corredor",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Relatório técnico que reúne informações ambientais e sociais sobre a área de influência da travessia do Rio Paraguai.",
+        "rbo.resumoEstendido": "O relatório sistematiza informações sobre áreas úmidas, espécies ameaçadas, comunidades ribeirinhas e indígenas e usos do rio na área de influência da travessia. Apresenta uma matriz de impactos potenciais e recomenda medidas de monitoramento contínuo durante e após as obras."
+      }
+    },
+    {
+      "chave": "documento-boletim", "colecao": "documentos",
+      "autores": ["pessoa-rojas", "pessoa-duarte"],
+      "locais": ["local-campo-grande", "local-antofagasta"],
+      "metadados": {
+        "dc.title": "Boletim de comércio exterior do corredor bioceânico — 1º semestre de 2025",
+        "dc.date.issued": "2025-08-01",
+        "rbo.dataFato": "2025-06-30",
+        "rbo.tipoConteudo": "documento",
+        "rbo.formato": "pdf",
+        "rbo.tema": ["Comércio exterior"],
+        "rbo.palavraChave": ["boletim", "exportações", "importações", "balança comercial"],
+        "rbo.regiao": "Corredor completo",
+        "rbo.fonte": "Núcleo de Estudos em Comércio Exterior",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Boletim semestral com indicadores de comércio entre os quatro países do corredor.",
+        "rbo.resumoEstendido": "O boletim reúne indicadores de exportações e importações entre Brasil, Paraguai, Argentina e Chile, com destaque para os produtos com maior potencial de usar o corredor, como grãos, carnes, celulose e minerais. É um registro de exemplo e não contém números reais."
+      }
+    },
+    {
+      "chave": "documento-guia-fauna", "colecao": "documentos",
+      "autores": ["pessoa-okada"],
+      "locais": ["local-chaco", "local-porto-murtinho"],
+      "relacionados": ["documento-diagnostico"],
+      "metadados": {
+        "dc.title": "Guia de boas práticas para passagens de fauna em rodovias do corredor",
+        "dc.date.issued": "2025-11-25",
+        "rbo.dataFato": "2025",
+        "rbo.tipoConteudo": "documento",
+        "rbo.formato": "pdf",
+        "rbo.tema": ["Meio ambiente e biodiversidade", "Infraestrutura e logística"],
+        "rbo.palavraChave": ["passagens de fauna", "mitigação", "ecologia de estradas", "guia técnico"],
+        "rbo.regiao": "Trecho paraguaio (Chaco)",
+        "rbo.fonte": "Grupo de Trabalho Socioambiental do Corredor",
+        "dc.language.iso": "pt_BR",
+        "dc.description.abstract": "Guia técnico com recomendações para projeto, instalação e monitoramento de passagens de fauna.",
+        "rbo.resumoEstendido": "O guia descreve tipos de passagens inferiores e superiores, critérios para escolher sua localização a partir de dados de atropelamento e cuidados de manutenção. Inclui fichas de campo para monitoramento e exemplos de cercas-guia adaptadas ao Pantanal e ao Chaco."
+      }
+    }
+  ]
+}

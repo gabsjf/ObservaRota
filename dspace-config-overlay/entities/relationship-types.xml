@@ -1,0 +1,173 @@
+<?xml version="1.0"?>
+<!DOCTYPE relationships SYSTEM "relationship-types.dtd">
+
+<!--
+  Entity types e relationship types customizados do ObservaRota (Rota Bio Oceânica).
+
+  DSpace não possui um "entity-type.xml" separado: os entity types (Artigo, Video,
+  Reportagem, Noticia, Documento, Pessoa, Local) são declarados implicitamente aqui,
+  como valores de <leftType>/<rightType>, e só passam a existir no banco depois de
+  rodar o comando:
+
+    dspace-cli initialize-entities -f /dspace/config/entities/relationship-types.xml
+
+  Este arquivo SUBSTITUI o relationship-types.xml padrão do DSpace (que define tipos
+  como Publication/Person/Project/OrgUnit) pelo modelo específico da Rota Bio Oceânica.
+  Caso os tipos padrão também sejam úteis no futuro, basta reintroduzir as entradas
+  originais aqui.
+-->
+
+<relationships>
+
+  <!-- ===================== Autoria (Pessoa <-> Conteúdo) ===================== -->
+
+  <type>
+    <leftType>Artigo</leftType>
+    <rightType>Pessoa</rightType>
+    <leftwardType>isAuthorOfArtigo</leftwardType>
+    <rightwardType>isArtigoOfAuthor</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Video</leftType>
+    <rightType>Pessoa</rightType>
+    <leftwardType>isAuthorOfVideo</leftwardType>
+    <rightwardType>isVideoOfAuthor</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Reportagem</leftType>
+    <rightType>Pessoa</rightType>
+    <leftwardType>isAuthorOfReportagem</leftwardType>
+    <rightwardType>isReportagemOfAuthor</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Noticia</leftType>
+    <rightType>Pessoa</rightType>
+    <leftwardType>isAuthorOfNoticia</leftwardType>
+    <rightwardType>isNoticiaOfAuthor</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Documento</leftType>
+    <rightType>Pessoa</rightType>
+    <leftwardType>isAuthorOfDocumento</leftwardType>
+    <rightwardType>isDocumentoOfAuthor</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <!-- ===================== Localização (Local <-> Conteúdo) ===================== -->
+
+  <type>
+    <leftType>Artigo</leftType>
+    <rightType>Local</rightType>
+    <leftwardType>isLocationOfArtigo</leftwardType>
+    <rightwardType>isArtigoOfLocation</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Video</leftType>
+    <rightType>Local</rightType>
+    <leftwardType>isLocationOfVideo</leftwardType>
+    <rightwardType>isVideoOfLocation</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Reportagem</leftType>
+    <rightType>Local</rightType>
+    <leftwardType>isLocationOfReportagem</leftwardType>
+    <rightwardType>isReportagemOfLocation</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Noticia</leftType>
+    <rightType>Local</rightType>
+    <leftwardType>isLocationOfNoticia</leftwardType>
+    <rightwardType>isNoticiaOfLocation</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Documento</leftType>
+    <rightType>Local</rightType>
+    <leftwardType>isLocationOfDocumento</leftwardType>
+    <rightwardType>isDocumentoOfLocation</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <!-- ===================== Conteúdo relacionado (mesmo tipo, simétrica) ===================== -->
+
+  <type>
+    <leftType>Artigo</leftType>
+    <rightType>Artigo</rightType>
+    <leftwardType>isRelatedTo</leftwardType>
+    <rightwardType>isRelatedTo</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Video</leftType>
+    <rightType>Video</rightType>
+    <leftwardType>isRelatedTo</leftwardType>
+    <rightwardType>isRelatedTo</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Reportagem</leftType>
+    <rightType>Reportagem</rightType>
+    <leftwardType>isRelatedTo</leftwardType>
+    <rightwardType>isRelatedTo</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Noticia</leftType>
+    <rightType>Noticia</rightType>
+    <leftwardType>isRelatedTo</leftwardType>
+    <rightwardType>isRelatedTo</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <type>
+    <leftType>Documento</leftType>
+    <rightType>Documento</rightType>
+    <leftwardType>isRelatedTo</leftwardType>
+    <rightwardType>isRelatedTo</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+  <!-- Exemplo explícito de relação cruzada entre tipos (ex: reportagem que cita um artigo) -->
+  <type>
+    <leftType>Reportagem</leftType>
+    <rightType>Artigo</rightType>
+    <leftwardType>isRelatedToArtigo</leftwardType>
+    <rightwardType>isRelatedToReportagem</rightwardType>
+    <leftCardinality><min>0</min></leftCardinality>
+    <rightCardinality><min>0</min></rightCardinality>
+  </type>
+
+</relationships>

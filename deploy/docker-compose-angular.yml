@@ -1,0 +1,34 @@
+# UI de teste temporaria (dspace-angular) do ObservaRota.
+# Copiado para dspace-backend/docker-compose-angular.yml pelo scripts/apply-overlay.ps1.
+#
+# Substitui o dspace/src/main/docker-compose/docker-compose-angular.yml do DSpace porque:
+#  - a porta 4000 e usada por outro servico nesta maquina, entao a UI e publicada na 4001
+#    (precisa bater com dspace.ui.url e rest.cors.allowed-origins em deploy/local.cfg);
+#  - o .env fixa DSPACE_VER=dspace-8_x, o que no arquivo original resolveria para a imagem
+#    de desenvolvimento (dspace-angular:dspace-8_x); aqui usamos a build de producao (-dist).
+
+networks:
+  default:
+    name: ${COMPOSE_PROJECT_NAME}_dspacenet
+    external: true
+services:
+  dspace-angular:
+    container_name: dspace-angular
+    depends_on:
+    - dspace
+    environment:
+      DSPACE_UI_SSL: 'false'
+      DSPACE_UI_HOST: dspace-angular
+      DSPACE_UI_PORT: '4000'
+      DSPACE_UI_NAMESPACE: /
+      DSPACE_UI_BASEURL: http://localhost:4001
+      DSPACE_REST_SSL: 'false'
+      DSPACE_REST_HOST: localhost
+      DSPACE_REST_PORT: '8080'
+      DSPACE_REST_NAMESPACE: /server
+      # SSR fala direto com o container do backend pela rede do Docker
+      DSPACE_REST_SSRBASEURL: http://dspace:8080/server
+    image: "${DOCKER_REGISTRY:-docker.io}/${DOCKER_OWNER:-dspace}/dspace-angular:${DSPACE_VER:-dspace-8_x}-dist"
+    ports:
+    - published: 4001
+      target: 4000

@@ -1,0 +1,16 @@
+# Clones efêmeros do DSpace (recriados por scripts/setup.ps1)
+dspace-backend/
+dspace-angular/
+
+# Volumes/dados locais do Docker
+assetstore/
+solr_data/
+pgdata/
+
+# Segredos locais
+deploy/.env
+*.local.cfg
+
+# Diversos
+.DS_Store
+Thumbs.db
